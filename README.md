@@ -29,16 +29,20 @@ In particular, the experience with `pytest` and timeout guards helps ensure that
    cd the-snake
 
 2. Create and activate a virtual environment
+    ```bash
     python3 -m venv venv
     source venv/bin/activate  # For Windows: venv\Scripts\activate
 
 3. Install dependencies:
+    ```bash
     pip install -r requirements.txt
 
 4. Run the game
+    ```bash
     python main.py
 
 5. Run the test suite:
+    ```bash
     pytest    
 
 
