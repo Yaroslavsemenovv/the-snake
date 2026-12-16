@@ -43,10 +43,4 @@ In particular, the experience with `pytest` and timeout guards helps ensure that
 
 5. Run the test suite:
     ```bash
-    pytest    
-
-
-
-
-
-
+    pytest
